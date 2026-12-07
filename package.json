@@ -1,0 +1,24 @@
+{
+  "name": "queda",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Arcade no terminal: desvie do que cai",
+  "bin": {
+    "queda": "./bin/queda"
+  },
+  "scripts": {
+    "dev": "node src/main.ts",
+    "build": "scriptc build src/main.ts -o queda-bin",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/game.test.ts test/app.test.ts"
+  },
+  "dependencies": {
+    "tui": "^0.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "scriptc": "^0.5.1",
+    "typescript": "^7.0.2"
+  }
+}
