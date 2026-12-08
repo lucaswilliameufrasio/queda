@@ -4,8 +4,22 @@ import { runApp } from "tui"
 import { createQueda } from "./app.ts"
 import { defaultBestPath, readBest, writeBest } from "./best.ts"
 
+const VERSION = "0.1.0"
+
+const HELP = `queda — arcade de terminal
+
+uso:
+  queda                 abre o jogo
+  queda --version       mostra a versão
+  queda --help          mostra esta ajuda`
+
+if (process.argv.includes("--help") || process.argv.includes("-h")) {
+  console.log(HELP)
+  process.exit(0)
+}
+
 if (process.argv.includes("--version") || process.argv.includes("-v")) {
-  console.log("queda 0.1.0")
+  console.log(`queda ${VERSION}`)
   process.exit(0)
 }
 
