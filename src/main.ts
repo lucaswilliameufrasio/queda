@@ -4,7 +4,7 @@ import { runApp } from "tui"
 import { createQueda } from "./app.ts"
 import { defaultBestPath, readBest, writeBest } from "./best.ts"
 
-const VERSION = "0.1.0"
+import { VERSION } from "./version.ts"
 
 const HELP = `queda — arcade de terminal
 
